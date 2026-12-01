@@ -45,6 +45,23 @@
       "categories": [],
       "summary": "Your goal should be to find the lowest abstraction that lets you build your application, switch models, and be able to take advantage of each model’s best features."
     },
+    "https://commandline.microsoft.com/?p=1092": {
+      "guid": "https://commandline.microsoft.com/?p=1092",
+      "title": "From coding to machine translation: The benefits of diffusion language models",
+      "link": "https://commandline.microsoft.com/diffusion-language-models-machine-translation-public-benchmarks/",
+      "published": "Mon, 30 Nov 2026 16:58:53 +0000",
+      "status": "episode",
+      "first_seen": "2026-12-01T09:20:19Z",
+      "checked_at": "2026-12-01T09:20:19Z",
+      "source_url": "https://commandline.microsoft.com/?content_audio=1092&content_sig=add2100c0c52919f1b9a7f5607424ae6c132d4a1a9abb1b6ab1e187ded9cee65",
+      "duration_sec": 434.94,
+      "size_bytes": 8700480,
+      "author": "Anuar Sharafudinov",
+      "categories": [
+        "Experiments"
+      ],
+      "summary": "How an experiment with diffusion language models, a disappointing SWE-Bench Verified result, and a change of direction led to a surprising discovery."
+    },
     "https://commandline.microsoft.com/?p=327": {
       "guid": "https://commandline.microsoft.com/?p=327",
       "title": "PyRIT: Democratizing AI red teaming through open-source tooling",

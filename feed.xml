@@ -17,7 +17,20 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 24 Nov 2026 17:12:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:58:53 +0000</lastBuildDate>
+    <item>
+      <title>From coding to machine translation: The benefits of diffusion language models</title>
+      <link>https://commandline.microsoft.com/diffusion-language-models-machine-translation-public-benchmarks/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1092</guid>
+      <pubDate>Mon, 30 Nov 2026 16:58:53 +0000</pubDate>
+      <itunes:author>Anuar Sharafudinov</itunes:author>
+      <category>Experiments</category>
+      <description>How an experiment with diffusion language models, a disappointing SWE-Bench Verified result, and a change of direction led to a surprising discovery.</description>
+      <itunes:summary>How an experiment with diffusion language models, a disappointing SWE-Bench Verified result, and a change of direction led to a surprising discovery.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>7:15</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1092&amp;content_sig=add2100c0c52919f1b9a7f5607424ae6c132d4a1a9abb1b6ab1e187ded9cee65" length="8700480" type="audio/mpeg" />
+    </item>
     <item>
       <title>Choose the right stack for your AI application</title>
       <link>https://commandline.microsoft.com/choose-the-right-stack-for-your-ai-application/</link>
