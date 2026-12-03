@@ -17,7 +17,20 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 16:58:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:10:49 +0000</lastBuildDate>
+    <item>
+      <title>Continuous improvement of agents and the evolution of evaluations: From reference answers to definitions of good</title>
+      <link>https://commandline.microsoft.com/continuous-improvement-of-agents-evaluation-of-evals/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1100</guid>
+      <pubDate>Thu, 03 Dec 2026 15:10:49 +0000</pubDate>
+      <itunes:author>Milena Marinova, AI Acceleration Studio, Microsoft Frontier Company</itunes:author>
+      <category>Conversation</category>
+      <description>Traditional golden datasets with reference answers can only capture limited agent outputs. For improvement, we need human-driven learning loops of evaluations with task-based criteria and reusable rubrics, refined by domain experts.</description>
+      <itunes:summary>Traditional golden datasets with reference answers can only capture limited agent outputs. For improvement, we need human-driven learning loops of evaluations with task-based criteria and reusable rubrics, refined by domain experts.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>9:59</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1100&amp;content_sig=2bbe4a3b8a013dbaa3ba75f5ec483b1375cdba24881cddfa6a0cdc22d9d848c8" length="11991360" type="audio/mpeg" />
+    </item>
     <item>
       <title>From coding to machine translation: The benefits of diffusion language models</title>
       <link>https://commandline.microsoft.com/diffusion-language-models-machine-translation-public-benchmarks/</link>
