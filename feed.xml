@@ -17,7 +17,20 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 15:10:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:34:05 +0000</lastBuildDate>
+    <item>
+      <title>Owning the learning loop: Continuous improvement down to the weights</title>
+      <link>https://commandline.microsoft.com/owning-the-learning-loop-continuous-improvement-down-to-the-weights/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1123</guid>
+      <pubDate>Fri, 11 Dec 2026 17:34:05 +0000</pubDate>
+      <itunes:author>Govind Kamtamneni, Daniel Holstein, Eric Clausen-Brown, Sujit Kamireddy, Harshith Arun Kumar, Corey Hill, Meng Tang, Omkar More, Vijay Aski</itunes:author>
+      <category>Deep Dive</category>
+      <description>Part of a company’s IP is the loop that turns its own work into better agents. We built that loop with customers in traditional industries using RL Environments and Programmed Training in Microsoft Foundry. On the tasks we measured, customized models beat the best models we could rent, at a small fraction of the token cost.</description>
+      <itunes:summary>Part of a company’s IP is the loop that turns its own work into better agents. We built that loop with customers in traditional industries using RL Environments and Programmed Training in Microsoft Foundry. On the tasks we measured, customized models beat the best models we could rent, at a small fraction of the token cost.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>22:11</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1123&amp;content_sig=48b456c132d75e88da3568058e6f650c6c72a0e45c5a3b6b9969a1b6ea349c7c" length="26623680" type="audio/mpeg" />
+    </item>
     <item>
       <title>Continuous improvement of agents and the evolution of evaluations: From reference answers to definitions of good</title>
       <link>https://commandline.microsoft.com/continuous-improvement-of-agents-evaluation-of-evals/</link>
