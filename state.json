@@ -96,6 +96,24 @@
       ],
       "summary": "Part of a company’s IP is the loop that turns its own work into better agents. We built that loop with customers in traditional industries using RL Environments and Programmed Training in Microsoft Foundry. On the tasks we measured, customized models beat the best models we could rent, at a small fraction of the token cost."
     },
+    "https://commandline.microsoft.com/?p=1131": {
+      "guid": "https://commandline.microsoft.com/?p=1131",
+      "title": "Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs",
+      "link": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+      "published": "Mon, 14 Dec 2026 17:39:18 +0000",
+      "status": "episode",
+      "first_seen": "2026-12-15T14:56:46Z",
+      "checked_at": "2026-12-15T14:56:47Z",
+      "source_url": "https://commandline.microsoft.com/?content_audio=1131&content_sig=3c28e4bb3d24d62763ad93cc408e657a6ccc149999d683e8e385e3ca3d0cfeed",
+      "duration_sec": 868.766,
+      "size_bytes": 17376960,
+      "author": "Luming Liang, Nevena Ilic Raicevic, Yiqi Zhong, Aleksandar Uzelac",
+      "categories": [
+        "Conversation",
+        "Deep Dive"
+      ],
+      "summary": "Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games."
+    },
     "https://commandline.microsoft.com/?p=327": {
       "guid": "https://commandline.microsoft.com/?p=327",
       "title": "PyRIT: Democratizing AI red teaming through open-source tooling",

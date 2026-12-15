@@ -17,7 +17,21 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 17:34:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:39:18 +0000</lastBuildDate>
+    <item>
+      <title>Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs</title>
+      <link>https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1131</guid>
+      <pubDate>Mon, 14 Dec 2026 17:39:18 +0000</pubDate>
+      <itunes:author>Luming Liang, Nevena Ilic Raicevic, Yiqi Zhong, Aleksandar Uzelac</itunes:author>
+      <category>Conversation</category>
+      <category>Deep Dive</category>
+      <description>Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games.</description>
+      <itunes:summary>Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>14:29</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1131&amp;content_sig=3c28e4bb3d24d62763ad93cc408e657a6ccc149999d683e8e385e3ca3d0cfeed" length="17376960" type="audio/mpeg" />
+    </item>
     <item>
       <title>Owning the learning loop: Continuous improvement down to the weights</title>
       <link>https://commandline.microsoft.com/owning-the-learning-loop-continuous-improvement-down-to-the-weights/</link>
