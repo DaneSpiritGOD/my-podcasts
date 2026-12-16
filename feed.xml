@@ -17,7 +17,21 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 17:39:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:48:41 +0000</lastBuildDate>
+    <item>
+      <title>We taught our agent to search like a frontier model. Its accuracy didn’t follow.</title>
+      <link>https://commandline.microsoft.com/reinforcement-fine-tuning-rft-agentic-improvement-foundry/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1150</guid>
+      <pubDate>Tue, 15 Dec 2026 15:48:41 +0000</pubDate>
+      <itunes:author>Shih-Yao Lin</itunes:author>
+      <category>Deep Dive</category>
+      <category>Experiments</category>
+      <description>What 11 runs of agentic reinforcement fine-tuning taught us about the difference between changing an agent’s behavior and making it better at its job.</description>
+      <itunes:summary>What 11 runs of agentic reinforcement fine-tuning taught us about the difference between changing an agent’s behavior and making it better at its job.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>23:23</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1150&amp;content_sig=810cdcdf23c2239ccbf7ebd43c9dec52af4b52f36f13a13edeed72adf573637f" length="28063680" type="audio/mpeg" />
+    </item>
     <item>
       <title>Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs</title>
       <link>https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/</link>

@@ -114,6 +114,24 @@
       ],
       "summary": "Introducing a family of super resolution models that are small enough to fit almost anywhere and fast enough to keep up with live video, from 30 fps video calls to 120 fps games."
     },
+    "https://commandline.microsoft.com/?p=1150": {
+      "guid": "https://commandline.microsoft.com/?p=1150",
+      "title": "We taught our agent to search like a frontier model. Its accuracy didn’t follow.",
+      "link": "https://commandline.microsoft.com/reinforcement-fine-tuning-rft-agentic-improvement-foundry/",
+      "published": "Tue, 15 Dec 2026 15:48:41 +0000",
+      "status": "episode",
+      "first_seen": "2026-12-16T09:09:56Z",
+      "checked_at": "2026-12-16T09:09:56Z",
+      "source_url": "https://commandline.microsoft.com/?content_audio=1150&content_sig=810cdcdf23c2239ccbf7ebd43c9dec52af4b52f36f13a13edeed72adf573637f",
+      "duration_sec": 1403.092,
+      "size_bytes": 28063680,
+      "author": "Shih-Yao Lin",
+      "categories": [
+        "Deep Dive",
+        "Experiments"
+      ],
+      "summary": "What 11 runs of agentic reinforcement fine-tuning taught us about the difference between changing an agent’s behavior and making it better at its job."
+    },
     "https://commandline.microsoft.com/?p=327": {
       "guid": "https://commandline.microsoft.com/?p=327",
       "title": "PyRIT: Democratizing AI red teaming through open-source tooling",
