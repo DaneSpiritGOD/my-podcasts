@@ -17,7 +17,20 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 15:48:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:29 +0000</lastBuildDate>
+    <item>
+      <title>Get out of the model’s way: How Foundry prompt agents work</title>
+      <link>https://commandline.microsoft.com/foundry-prompt-agents-when-to-use-vs-copilot-harness-or-hosted-agent/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1166</guid>
+      <pubDate>Wed, 16 Dec 2026 22:04:29 +0000</pubDate>
+      <itunes:author>Bala Venkataraman, Chetan Toshniwal</itunes:author>
+      <category>Deep Dive</category>
+      <description>Sometimes the simplest agent is the right one. Here’s a look at how Foundry prompt agents work and when to reach for more.</description>
+      <itunes:summary>Sometimes the simplest agent is the right one. Here’s a look at how Foundry prompt agents work and when to reach for more.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>11:54</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1166&amp;content_sig=c60b09a98cb0cad60de72055686ddcf50117bd124da06cadec84784c68679752" length="14290560" type="audio/mpeg" />
+    </item>
     <item>
       <title>We taught our agent to search like a frontier model. Its accuracy didn’t follow.</title>
       <link>https://commandline.microsoft.com/reinforcement-fine-tuning-rft-agentic-improvement-foundry/</link>
