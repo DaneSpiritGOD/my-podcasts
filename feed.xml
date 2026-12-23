@@ -17,7 +17,20 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:15:07 +0000</lastBuildDate>
+    <item>
+      <title>When agents write the code: Lessons from rebuilding Microsoft Photos</title>
+      <link>https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1182</guid>
+      <pubDate>Tue, 22 Dec 2026 22:15:07 +0000</pubDate>
+      <itunes:author>Gaia Carini, Andrew Koltz, Roger Lueder</itunes:author>
+      <category>Deep Dive</category>
+      <description>We rebuilt the Microsoft Photos app’s front end with AI agents. Here’s how that changed the way our team works—and how we made sure each change made the app better.</description>
+      <itunes:summary>We rebuilt the Microsoft Photos app’s front end with AI agents. Here’s how that changed the way our team works—and how we made sure each change made the app better.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>12:40</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1182&amp;content_sig=3683307a99e9b210f695e4e842550d2ab11c9f22f20e4d61942aef9768b71f9e" length="15204480" type="audio/mpeg" />
+    </item>
     <item>
       <title>Get out of the model’s way: How Foundry prompt agents work</title>
       <link>https://commandline.microsoft.com/foundry-prompt-agents-when-to-use-vs-copilot-harness-or-hosted-agent/</link>

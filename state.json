@@ -149,6 +149,23 @@
       ],
       "summary": "Sometimes the simplest agent is the right one. Here’s a look at how Foundry prompt agents work and when to reach for more."
     },
+    "https://commandline.microsoft.com/?p=1182": {
+      "guid": "https://commandline.microsoft.com/?p=1182",
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+      "link": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+      "published": "Tue, 22 Dec 2026 22:15:07 +0000",
+      "status": "episode",
+      "first_seen": "2026-12-23T00:18:34Z",
+      "checked_at": "2026-12-23T00:18:34Z",
+      "source_url": "https://commandline.microsoft.com/?content_audio=1182&content_sig=3683307a99e9b210f695e4e842550d2ab11c9f22f20e4d61942aef9768b71f9e",
+      "duration_sec": 760.138,
+      "size_bytes": 15204480,
+      "author": "Gaia Carini, Andrew Koltz, Roger Lueder",
+      "categories": [
+        "Deep Dive"
+      ],
+      "summary": "We rebuilt the Microsoft Photos app’s front end with AI agents. Here’s how that changed the way our team works—and how we made sure each change made the app better."
+    },
     "https://commandline.microsoft.com/?p=327": {
       "guid": "https://commandline.microsoft.com/?p=327",
       "title": "PyRIT: Democratizing AI red teaming through open-source tooling",
