@@ -17,7 +17,33 @@
       <link>https://commandline.microsoft.com/</link>
     </image>
     <atom:link href="https://raw.githubusercontent.com/DaneSpiritGOD/my-podcasts/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 22:15:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:37:24 +0000</lastBuildDate>
+    <item>
+      <title>Ctrl+Alt+2026: The top 12 stories of our inaugural year</title>
+      <link>https://commandline.microsoft.com/2026-wrapped-top-12-stories/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1193</guid>
+      <pubDate>Wed, 23 Dec 2026 14:37:24 +0000</pubDate>
+      <itunes:author>Command Line team</itunes:author>
+      <category>Conversation</category>
+      <description>New models, agentic workflows, and a brand-new playbook for developers. Rewind the year with Command Line’s 12 most-read stories.</description>
+      <itunes:summary>New models, agentic workflows, and a brand-new playbook for developers. Rewind the year with Command Line’s 12 most-read stories.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>7:04</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1193&amp;content_sig=098d2a84ad9f1333b721c2b37a63fdab09d77fa9ac62e2f235c57b1a7087fbf6" length="8475360" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>You’re the client now: Cheap code doesn’t eliminate the cost of being wrong</title>
+      <link>https://commandline.microsoft.com/cheap-code-cost-of-being-wrong-engineers-as-clients/</link>
+      <guid isPermaLink="false">https://commandline.microsoft.com/?p=1189</guid>
+      <pubDate>Wed, 23 Dec 2026 00:48:08 +0000</pubDate>
+      <itunes:author>Marco Olivo</itunes:author>
+      <category>Conversation</category>
+      <description>AI agents can build software in hours. But building the wrong thing still comes at a cost. Here’s why engineers must rethink how they define what gets built.</description>
+      <itunes:summary>AI agents can build software in hours. But building the wrong thing still comes at a cost. Here’s why engineers must rethink how they define what gets built.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>13:39</itunes:duration>
+      <enclosure url="https://commandline.microsoft.com/?content_audio=1189&amp;content_sig=f69ddcf091e150e4ae43290430265aecc9a9b57e956a3ea80af76cdc44f811ae" length="16380480" type="audio/mpeg" />
+    </item>
     <item>
       <title>When agents write the code: Lessons from rebuilding Microsoft Photos</title>
       <link>https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/</link>
